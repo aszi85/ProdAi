@@ -1,0 +1,7 @@
+{
+  "name": "ProdAI - Intelligent Productivity Suite",
+  "description": "A comprehensive AI-powered productivity assistant that organizes tasks, analyzes behavior, manages emails, and categorizes files using Google Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
